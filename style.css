@@ -1,0 +1,28 @@
+h1{ 
+    color: blueviolet;
+    font-size: 50;
+    text-transform: uppercase;
+}
+h2{
+    color: aquamarine;
+    font-size: 45;
+    text-transform: uppercase;
+}
+h3{
+    color: blueviolet;
+    font-size: 45;
+    text-transform:none;
+}
+h4{
+    color: aquamarine;
+    font-size: 45;
+    text-transform:none;
+}
+h5{
+    color: blueviolet;
+    font-size: 50;
+    text-transform: none;
+}
+.img{
+    width: 350px;
+}
